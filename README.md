@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0041-first-missing-positive) |
 | [0059-spiral-matrix-ii](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0059-spiral-matrix-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0016-3sum-closest](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0143-reorder-list](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0160-intersection-of-two-linked-lists) |
