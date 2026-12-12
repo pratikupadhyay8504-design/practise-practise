@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -408,4 +410,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0175-combine-two-tables) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/pratikupadhyay8504-design/practise-practise/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
